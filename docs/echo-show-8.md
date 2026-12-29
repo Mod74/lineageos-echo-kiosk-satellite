@@ -38,7 +38,7 @@ This guide is for the Echo Show 8 from 2019. The [Echo Show 8 (2nd gen)](echo-sh
    adb shell getprop ro.twrp.version
    ```
 
-   It must print `3.7.0_9-0`. If it prints anything else, stop here and see [Getting into TWRP](twrp.md#echo-show-8-1st-gen).
+   It must print `3.7.0_9-0`. If it prints anything else, stop here and see [Getting into TWRP](twrp.md#echo-show-8-1st-gen). If ADB doesn't list any devices, in TWRP, open Mount and toggle MTP off. On some devices, this restores the regular ADB connection.
 
 3. Erase the Show and install the image. Replace `<image>.zip` with the file you downloaded:
 
